@@ -4,7 +4,7 @@
 - For each recipe an arbitrary number of images can be attached.
 - A recipe defines how many portions there are.
 - The menu is stored on a per day base. It also defines the number of portions.
-- Each day several breakfasts, lunches and dinners can be saved in a menu.
+- Each day several breakfast, lunch and dinner recipes can be saved in a menu.
 
 
 Table INGREDIENT
